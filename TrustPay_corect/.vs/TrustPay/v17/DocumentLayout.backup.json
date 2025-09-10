@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\dto\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\dto\\userupdatedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\dto\\transferrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\dto\\transferrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\dto\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\data\\dbtrustpaycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\data\\dbtrustpaycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\controllers\\transactionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\controllers\\accountscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|c:\\users\\andrada\\documents\\semestru 2\\proiect repository2\\trustpay_project\\trustpay_corect\\trustpay\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4342B3B9-C93D-4A36-B75B-8CF3FF71C7E5}|TrustPay\\TrustPay.csproj|solutionrelative:trustpay\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Program.cs",
+              "RelativeDocumentMoniker": "TrustPay\\Program.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Program.cs",
+              "RelativeToolTip": "TrustPay\\Program.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T11:25:17.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserUpdateDto.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\DTO\\UserUpdateDto.cs",
+              "RelativeDocumentMoniker": "TrustPay\\DTO\\UserUpdateDto.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\DTO\\UserUpdateDto.cs",
+              "RelativeToolTip": "TrustPay\\DTO\\UserUpdateDto.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAcwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T11:18:16.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TransferRequest.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\DTO\\TransferRequest.cs",
+              "RelativeDocumentMoniker": "TrustPay\\DTO\\TransferRequest.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\DTO\\TransferRequest.cs",
+              "RelativeToolTip": "TrustPay\\DTO\\TransferRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T11:18:00.164Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\DTO\\LoginDto.cs",
+              "RelativeDocumentMoniker": "TrustPay\\DTO\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\DTO\\LoginDto.cs",
+              "RelativeToolTip": "TrustPay\\DTO\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T11:17:58.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DbTrustPayContext.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Data\\DbTrustPayContext.cs",
+              "RelativeDocumentMoniker": "TrustPay\\Data\\DbTrustPayContext.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Data\\DbTrustPayContext.cs",
+              "RelativeToolTip": "TrustPay\\Data\\DbTrustPayContext.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAqwGYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-02T11:15:13.132Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "TrustPay\\Controllers\\UsersController.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "TrustPay\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAJYAAAAAAAAAAAAAALIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T18:14:48.015Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AccountsController.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Controllers\\AccountsController.cs",
+              "RelativeDocumentMoniker": "TrustPay\\Controllers\\AccountsController.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Controllers\\AccountsController.cs",
+              "RelativeToolTip": "TrustPay\\Controllers\\AccountsController.cs",
+              "ViewState": "AgIAAJUAAAAAAAAAAAAqwKYAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:43:40.319Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TransactionsController.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Controllers\\TransactionsController.cs",
+              "RelativeDocumentMoniker": "TrustPay\\Controllers\\TransactionsController.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Controllers\\TransactionsController.cs",
+              "RelativeToolTip": "TrustPay\\Controllers\\TransactionsController.cs",
+              "ViewState": "AgIAAOwAAAAAAAAAAAAAAAEBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-01T16:43:33.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Models\\User.cs",
+              "RelativeDocumentMoniker": "TrustPay\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\Andrada\\Documents\\semestru 2\\proiect repository2\\TrustPay_Project\\TrustPay_corect\\TrustPay\\Models\\User.cs",
+              "RelativeToolTip": "TrustPay\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-27T19:19:43.26Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
